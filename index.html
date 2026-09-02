@@ -61,6 +61,13 @@
 <h4>Things to know</h4>
 <ol>
 <li>Only use your processing units assembly or machine dependent bitwise operators if you need to use non standard parts/elements of the processing units, If you need absolute precision/timing accuracy (each type of instruction uses only a specific amount of processing unit cycles)(For Example: The timing of an Operating System or the Operating System's timing functions do not work well for you) or if you need to create a programming language that fits your criteria.</li>
+<li>The Information for the processing units you will need, if you need to write in the processing units assembly or machine dependent bitwise operators.</li>
+<ul>
+<li>The ISA Manual: Tells you all the possible instructions and what they do.</li>
+<li>The Microarchitecture Guide: Tells you how long an instruction takes and how frequently you can feed the same instruction if there are no data dependencies.</li>
+<li>The ABI Specification: Tells you how to pass data to functions and how to play nice with an OS to prevent software from crashing.</li>
+<li>The Hardware/Memory Map: Tells you exactly where the pinout wires on the mainboard lead, mapping memory addresses to real-world hardware like the computing devices(i.e.: smartphones, PCs, Game Consoles, etc) inputs or outputs.</li>
+</ul>
 <li>This is the query you need first for finding the right language.</li>
 <ol>
 <li>License = MIT or Apache</li>
